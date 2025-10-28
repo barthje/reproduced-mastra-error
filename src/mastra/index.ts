@@ -5,6 +5,7 @@ import { LibSQLStore } from '@mastra/libsql';
 import { weatherWorkflow } from './workflows/weather-workflow';
 import { weatherAgent } from './agents/weather-agent';
 import { toolCallAppropriatenessScorer, completenessScorer, translationScorer } from './scorers/weather-scorer';
+import { logger } from '../lib/logger/logger';
 
 export const mastra = new Mastra({
   workflows: { weatherWorkflow },
@@ -14,10 +15,7 @@ export const mastra = new Mastra({
     // stores observability, scores, ... into memory storage, if it needs to persist, change to file:../mastra.db
     url: ":memory:",
   }),
-  logger: new PinoLogger({
-    name: 'Mastra',
-    level: 'info',
-  }),
+  // logger: logger,
   // telemetry: {
   //   // Telemetry is deprecated and will be removed in the Nov 4th release
   //   enabled: false,
