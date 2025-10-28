@@ -1,0 +1,52 @@
+{
+  "name": "ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run --coverage",
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives",
+    "lint:fix": "eslint . --ext ts,tsx --report-unused-disable-directives --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/google-vertex": "^3.0.52",
+    "@google-cloud/pino-logging-gcp-config": "^1.2.0",
+    "@mastra/core": "0.22.2",
+    "@mastra/evals": "0.14.1",
+    "@mastra/libsql": "0.16.0",
+    "@mastra/loggers": "0.10.17",
+    "@mastra/memory": "0.15.8",
+    "firebase-admin": "^13.5.0",
+    "google-auth-library": "^10.4.1",
+    "pino": "^9.14.0",
+    "weaviate-client": "^3.9.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "@types/node": "^24.9.1",
+    "@vitest/coverage-v8": "^4.0.1",
+    "eslint": "^9.38.0",
+    "license-checker": "^25.0.1",
+    "mastra": "0.17.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.2",
+    "vitest": "^4.0.1"
+  },
+  "overrides": {
+    "jsondiffpatch": "0.7.3",
+    "vite": "6.4.1",
+    "hono": "4.10.2"
+  }
+}
