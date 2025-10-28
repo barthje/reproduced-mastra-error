@@ -8,6 +8,7 @@ When you comment this line and build again you won't see the error
 
 ### Steps to reproduce
 Make sure const weaviate = getWeaviateClient() is uncommented in `weather-tool.ts`
+make sure logger: logger is commented in `index.ts` otherwise it might show the wrong error
 ```
 npm i
 npm run build
@@ -28,8 +29,10 @@ TypeError: Cannot read properties of undefined (reading 'prototype')
 
 ## throw new ERR_INVALID_ARG_TYPE('superCtor', 'Function', superCtor);
 This error happens when I replace the logger with a new Pino logger that I've overwritten with a class.
-(See `logger.ts`
+(See `logger.ts`)
+
 Make sure logger: logger is uncommented in index.ts
+Make sure weaviate = getWeaviateClient() is comented in `weather-tools.ts` otherwise you might show the wrong error
 ```
 npm i
 npm run build
