@@ -1,5 +1,7 @@
 # Errors
 
+For both errors there are more ways to trigger it but these were the easiest to replicate in a small as possible repo.
+
 ## ReflectionObject$6.prototype
 This error happens when I add `const weaviate = getWeaviateClient()` to a tool e.g. in `weather-tool.ts` 
 When you comment this line and build again you won't see the error
